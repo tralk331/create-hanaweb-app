@@ -1,0 +1,28 @@
+{
+  "name": "create-hanaweb-app",
+  "version": "1.0.0",
+  "description": "Scaffold a new Payload + Next.js app from the hanaweb starter template",
+  "type": "module",
+  "bin": {
+    "create-hanaweb-app": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "payload",
+    "nextjs",
+    "starter",
+    "create",
+    "scaffold",
+    "template"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "giget": "^1.2.5",
+    "prompts": "^2.4.2"
+  }
+}
